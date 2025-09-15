@@ -1,0 +1,12 @@
+[project]
+name = "mlpy2509"
+version = "0.1.0"
+description = "Python examples and exercises for Machine Learning with Python (Sep 2025)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.6",
+    "pandas>=2.3.2",
+    "scikit-learn>=1.7.2",
+]
