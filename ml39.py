@@ -4,7 +4,7 @@ from sklearn.cluster import KMeans
 from sklearn.mixture import GaussianMixture
 import matplotlib.pyplot as plt
 
-X = read_csv("data/long_clusters.csv")
+X = read_csv("data/long_clusters.csv").values
 km = KMeans(n_clusters=3, n_init=10).fit(X)
 labels = GaussianMixture(n_components=3).fit_predict(X)
 
